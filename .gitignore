@@ -1,0 +1,9 @@
+# Ignore Python env
+my_pytorch_env/
+__pycache__/
+
+# Ignore datasets
+data/*.tar.gz
+
+# macOS junk
+.DS_Store
